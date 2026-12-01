@@ -1,0 +1,13 @@
+{
+  "region": "us-east-1",
+  "stack_name": "bug-report-tool-stack",
+  "gateway_id": "bug-report-tool-stack-gateway-nlycq0cqwq",
+  "gateway_arn": "arn:aws:bedrock-agentcore:us-east-1:052747577735:gateway/bug-report-tool-stack-gateway-nlycq0cqwq",
+  "gateway_url": "https://bug-report-tool-stack-gateway-nlycq0cqwq.gateway.bedrock-agentcore.us-east-1.amazonaws.com/mcp",
+  "target_id": "F88I3EMGSP",
+  "harness_execution_role_arn": "arn:aws:iam::052747577735:role/bug-report-tool-stack-harness-role",
+  "harness_name": "support_chatbot",
+  "harness_id": "support_chatbot-6G2vNopYeE",
+  "harness_arn": "arn:aws:bedrock-agentcore:us-east-1:052747577735:harness/support_chatbot-6G2vNopYeE",
+  "model_id": "us.amazon.nova-pro-v1:0"
+}

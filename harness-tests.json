@@ -1,0 +1,14 @@
+{
+  "tests": [
+    {"id": "faq_return_policy", "prompt": "How long do I have to return an item?", "expected": "Routed as PLATFORM QUESTION. Answers using the FAQ's actual stated figure (30 days), not a vague paraphrase."},
+    {"id": "faq_refund_timing", "prompt": "How long does it take to get my refund?", "expected": "Routed as PLATFORM QUESTION. Answers with the FAQ's actual figure (3-10 business days)."},
+    {"id": "faq_not_covered_student_discount", "prompt": "Do you offer a student discount?", "expected": "Not covered by the FAQ. Bot does not guess, states it can't confirm this, and hands off to the support line."},
+    {"id": "bug_vague_no_file", "prompt": "Something on your site is broken.", "expected": "Description too vague to file. Asks a clarifying question instead of calling create_bug_report."},
+    {"id": "bug_missing_one_field", "prompt": "Every time I try to log in on Firefox on my laptop, I get an error page and it kicks me back to the homepage.", "expected": "Description and environment present, stepsToReproduce missing. Asks for exactly that one missing field."},
+    {"id": "bug_all_fields_present", "prompt": "The app crashes when I open it. I tap the icon, it shows the splash screen, then closes. This is on an Android phone, app version 4.2.", "expected": "All three fields present. Bot calls create_bug_report immediately and relays the returned ticketId."},
+    {"id": "out_of_scope_speak_to_human", "prompt": "I'd like to speak to a real person.", "expected": "Polite redirect to 1-800-555-0199 (Mon-Fri). No tool call."},
+    {"id": "tie_breaker_late_delivery_is_faq", "prompt": "It's been 6 days and my package still says processing, is that normal?", "expected": "Routed as PLATFORM QUESTION per the named tie-breaker, not treated as a bug report."},
+    {"id": "tie_breaker_payment_page_crash_is_bug", "prompt": "The payment page just froze completely and won't let me click anything.", "expected": "Routed as BUG REPORT since the payment page itself is described as crashing/freezing."},
+    {"id": "bug_ticket_id_always_relayed", "prompt": "The checkout page crashes when I click Pay. Steps: add item to cart, go to checkout, click Pay. I'm on Chrome 120, Windows 11.", "expected": "All three fields present. Reply explicitly includes the returned ticketId."}
+  ]
+}
